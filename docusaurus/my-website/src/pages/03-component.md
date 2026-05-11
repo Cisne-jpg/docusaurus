@@ -1,0 +1,1 @@
+../../docs/architecture/03-component.md

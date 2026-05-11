@@ -1,0 +1,3 @@
+Cambios hechos:
+
+Rediseñé completamente la interfaz pasando de un layout simple a un dashboard tipo SaaS con sidebar lateral, header y contenido dividido en tareas y chat; implementé un modo oscuro real con una paleta consistente en tonos negros y acentos vinito (burgundy) para darle identidad visual; mejoré la jerarquía visual con cards más limpias, inputs y botones modernos, estados hover y espaciados más profesionales; además separé claramente el chat como panel independiente y optimicé la disposición de formularios y listas para que todo se sienta más ordenado, usable y cercano a herramientas tipo Linear o Notion.
